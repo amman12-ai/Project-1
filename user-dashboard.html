@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User Dashboard - Aminul Islam Amman</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="all.css">
+
+  <style>
+    .navbar-bg {background-color: #212529 !important;}
+    .navbar-nav .nav-link {color: #f8f9fa !important; font-weight: 500;}
+    .navbar-nav .nav-link:hover {color: #ffc107 !important;}
+    .footer-bg {background-color: #111; color: #fff; padding: 30px 0;}
+    .dashboard-header {background-color: #db2222; color: #fff; padding: 30px; border-radius: 10px; margin-bottom: 20px;}
+    .card-dashboard {border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);}
+    .card-dashboard .card-body {padding: 20px;}
+    .quick-link {margin-bottom: 10px;}
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="container-fluid header-bg py-3 text-light bg-danger">
+  <div class="row align-items-center">
+    <div class="col-md-1 text-center">
+      <img src="image/ai3.png" class="img-fluid rounded-pill" width="70" alt="Logo">
+    </div>
+    <div class="col-md-11">
+      <h3 class="mb-0">Aminul Islam Amman</h3>
+      <h5>Roll: 875525</h5>
+    </div>
+  </div>
+</div>
+<nav class="navbar navbar-expand-sm navbar-dark navbar-bg sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="image/ai3.png" alt="Logo" width="50" height="50" class="me-2 rounded-circle">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="photo.html">Photo Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="departmentsDropdown" role="button" data-bs-toggle="dropdown">Departments</a>
+          <ul class="dropdown-menu" aria-labelledby="departmentsDropdown">
+            <li><a class="dropdown-item" href="web-development.html">Web Development</a></li>
+            <li><a class="dropdown-item" href="app.html">App Development</a></li>
+            <li><a class="dropdown-item" href="uiux.html">UI / UX Design</a></li>
+            <li><a class="dropdown-item" href="digital.html">Digital Marketing</a></li>
+            <li><a class="dropdown-item" href="cyber.html">Cyber Security</a></li>
+            <li><a class="dropdown-item" href="Employ.html">Our Team</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="moreInfoDropdown" role="button" data-bs-toggle="dropdown">More Info</a>
+          <ul class="dropdown-menu" aria-labelledby="moreInfoDropdown">
+            <li><a class="dropdown-item" href="serices.html">All Services</a></li>
+            <li><a class="dropdown-item" href="events.html">Events</a></li>
+            <li><a class="dropdown-item" href="downloads.html">Downloads</a></li>
+            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item" href="why-choose-us.html">Why Choose Us</a></li>
+            <li><a class="dropdown-item" href="awards.html">Awards</a></li>
+            <li><a class="dropdown-item" href="user-dashboard.html">User Dashboard</a></li>
+            <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search...">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- Dashboard Section -->
+<div class="container my-5">
+  <div class="dashboard-header">
+    <h2>Welcome, Aminul Islam Amman!</h2>
+    <p>Here’s your personalized dashboard overview.</p>
+  </div>
+
+  <div class="row">
+    <!-- User Info Card -->
+    <div class="col-md-4 mb-4">
+      <div class="card card-dashboard">
+        <div class="card-body">
+          <h5 class="card-title"><i class="bi bi-person-circle"></i> User Info</h5>
+          <p><strong>Name:</strong> Aminul Islam Amman</p>
+          <p><strong>Email:</strong> amman@example.com</p>
+          <p><strong>Role:</strong> Admin</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Activity Card -->
+    <div class="col-md-8 mb-4">
+      <div class="card card-dashboard">
+        <div class="card-body">
+          <h5 class="card-title"><i class="bi bi-clock-history"></i> Recent Activity</h5>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Logged in 1 hour ago</li>
+            <li class="list-group-item">Updated profile information</li>
+            <li class="list-group-item">Downloaded "Web Development Guide"</li>
+            <li class="list-group-item">Posted a new blog article</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Links -->
+  <div class="row">
+    <div class="col-md-12 mb-4">
+      <div class="card card-dashboard">
+        <div class="card-body">
+          <h5 class="card-title"><i class="bi bi-grid"></i> Quick Actions</h5>
+          <div class="row">
+            <div class="col-md-3 quick-link">
+              <a href="downloads.html" class="btn btn-primary w-100"><i class="bi bi-download"></i> Downloads</a>
+            </div>
+            <div class="col-md-3 quick-link">
+              <a href="profile.html" class="btn btn-success w-100"><i class="bi bi-pencil-square"></i> Edit Profile</a>
+            </div>
+            <div class="col-md-3 quick-link">
+              <a href="blog.html" class="btn btn-warning w-100"><i class="bi bi-journal-text"></i> My Blog</a>
+            </div>
+            <div class="col-md-3 quick-link">
+              <a href="events.html" class="btn btn-danger w-100"><i class="bi bi-calendar-event"></i> My Events</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer-bg">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <div class="col-md-3 mb-3">
+        <p class="mb-0">© 2025 Aminul Islam Amman. All Rights Reserved.</p>
+      </div>
+      <div class="col-md-3 mb-3">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+          <li><a href="blog.html" class="text-light text-decoration-none">Blog</a></li>
+          <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-3">
+        <h5>Address</h5>
+        <p>Kotbari, Cumilla</p>
+      </div>
+      <div class="col-md-3">
+        <h5>Follow Me</h5>
+        <a href="#" class="text-light me-2"><i class="bi bi-facebook fs-4"></i></a>
+        <a href="#" class="text-light me-2"><i class="bi bi-twitter fs-4"></i></a>
+        <a href="#" class="text-light me-2"><i class="bi bi-instagram fs-4"></i></a>
+        <a href="#" class="text-light me-2"><i class="bi bi-youtube fs-4"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
